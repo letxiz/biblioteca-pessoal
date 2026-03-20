@@ -18,5 +18,5 @@ O status deve ser exatamente:
 "Assistido" ou "Na fila"
 
 🎯 Objetivo:
-Mostrar um resumo das obras cadastradas
+Mostrar um resumo das obras cada stradas
 */
