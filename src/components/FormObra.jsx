@@ -6,7 +6,7 @@
 1. Criar campos (inputs) para:
 
    * título
-   * gênero
+   * gênero 
    * nota (1 a 5)
    * status (Assistido / Na fila)
    * descrição
