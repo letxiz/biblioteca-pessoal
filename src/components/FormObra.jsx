@@ -8,6 +8,12 @@
    * título
    * gênero 
    * nota (1 a 5)
+   * 
+   * 
+   * 
+   * 
+   * 
+   * 
    * status (Assistido / Na fila)
    * descrição
 
